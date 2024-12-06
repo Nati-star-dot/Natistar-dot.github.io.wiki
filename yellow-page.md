@@ -2,10 +2,10 @@
 <head>
 <style>
 body{
-background-color:#FFF4A3;
+background-color:#FFFF00;
 }
 div{
-background-color:yellow
+background-color: yellow
 }
 </style>
 </head>
